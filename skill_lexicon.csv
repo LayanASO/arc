@@ -1,0 +1,340 @@
+skill,alias
+microsoft office,ms office
+microsoft office,office suite
+excel,spreadsheets
+powerpoint,powerpoint
+data analysis,data analytics
+data analysis,data analyses
+quantitative analysis,quantitative analysis
+project management,project manager
+project management,program management
+pmp,project management professional
+change management,change management
+process improvement,process improvements
+process improvement,process re-engineering
+process improvement,business process reengineering
+quality control,quality assurance
+quality control,qa
+quality control,qc
+root cause analysis,rca
+inventory management,inventory control
+inventory management,parts inventory
+budgeting,budget
+budgeting,budgets
+budgeting,budget management
+forecasting,forecast
+forecasting,forecasts
+negotiation,negotiations
+negotiation,negotiating
+negotiation,negotiated
+customer service,client service
+sales,sales
+business development,business development
+event planning,event management
+event planning,events planning
+driver's license,drivers license
+driver's license,driver license
+driver's license,driving record
+driver's license,cdl
+cpa,certified public accountant
+gaap,generally accepted accounting principles
+sarbanes-oxley,sox
+sarbanes-oxley,sarbanes oxley
+internal controls,internal control
+auditing,audit
+auditing,audits
+financial reporting,financial statements
+financial reporting,financial reports
+financial analysis,financial analysis
+financial modeling,financial models
+financial modeling,financial modelling
+variance analysis,variance analysis
+general ledger,gl
+accounts payable,a/p
+accounts receivable,a/r
+payroll,payroll
+month-end close,month end close
+month-end close,month-end closing
+month-end close,month end closing
+cost accounting,cost accounting
+cash management,cash flow management
+erp systems,erp
+erp systems,netsuite
+erp systems,sap
+erp systems,oracle
+tax returns,tax return
+tax returns,form 1120
+tax research,tax research
+tax planning,tax strategies
+asc 740,tax provision
+asc 740,fas 109
+transfer pricing,transfer pricing
+sales and use tax,sales tax
+risk management,risk management
+credit analysis,credit underwriting
+credit analysis,underwriting
+commercial lending,commercial loans
+commercial lending,commercial loan
+commercial lending,corporate lending
+treasury management,treasury management
+portfolio management,portfolio management
+relationship management,relationship manager
+cold calling,cold calling
+recruitment,recruiting
+recruitment,talent acquisition
+onboarding,on-boarding
+employee relations,employee relations
+performance management,performance reviews
+performance management,performance evaluations
+performance management,performance appraisals
+compensation and benefits,compensation
+compensation and benefits,benefits administration
+succession planning,succession planning
+hris,hrms
+employment law,labor law
+employment law,labor laws
+employment law,employment laws
+workforce planning,workforce planning
+employee engagement,employee engagement
+staff training,training programs
+staff training,employee training
+coaching,coaching
+mentoring,mentored
+mentoring,mentor
+lesson planning,lesson plans
+lesson planning,lesson plan
+curriculum development,curriculum design
+curriculum development,curriculum
+classroom management,classroom management
+differentiated instruction,differentiate instruction
+teaching certification,teaching credential
+teaching certification,teaching license
+teaching certification,teacher certification
+teaching certification,teaching certificate
+mathematics,math
+mathematics,algebra
+mathematics,geometry
+mathematics,trigonometry
+mathematics,calculus
+mathematics,pre-calculus
+educational technology,learning management system
+educational technology,learning management systems
+educational technology,interactive whiteboard
+educational technology,interactive whiteboards
+educational technology,smartboard
+educational technology,google classroom
+special education,special needs
+special education,iep
+tutoring,tutor
+tutoring,tutored
+english language learners,ell
+english language learners,esl
+juris doctor,j.d.
+juris doctor,jd
+license to practice law,admitted to the bar
+license to practice law,state bar
+license to practice law,licensed attorney
+litigation,litigator
+trial advocacy,jury trial
+trial advocacy,jury trials
+trial advocacy,first-chair
+trial advocacy,first chair
+oral advocacy,oral argument
+oral advocacy,oral arguments
+civil procedure,civil procedure
+rules of evidence,rules of evidence
+legal research,westlaw
+legal research,lexisnexis
+legal writing,legal writing
+e-discovery,electronic discovery
+e-discovery,ediscovery
+depositions,deposition
+mediation,mediator
+arbitration,arbitrator
+alternative dispute resolution,adr
+rn license,registered nurse
+rn license,rn
+nursing degree,bsn
+nursing degree,adn
+nursing degree,bachelor of science in nursing
+nursing degree,associate degree in nursing
+bls,basic life support
+acls,advanced cardiac life support
+pals,pediatric advanced life support
+acute care,acute care
+emergency nursing,emergency department
+emergency nursing,emergency room
+triage,triage
+trauma care,trauma nursing
+trauma care,trauma team
+critical care,icu
+critical care,intensive care
+iv therapy,intravenous
+iv therapy,iv access
+iv therapy,iv insertion
+ekg,ecg
+ekg,electrocardiogram
+medication administration,administer medications
+medication administration,administering medications
+wound care,wound care
+electronic medical records,emr
+electronic medical records,ehr
+electronic medical records,electronic health records
+electronic medical records,electronic health record
+electronic medical records,epic
+patient education,patient education
+hipaa,hipaa
+vital signs,vital signs
+infection control,infection control
+cpr,cpr/aed
+cpr,aed
+first aid,first aid
+personal training certification,nasm
+personal training certification,acsm
+personal training certification,nsca
+personal training certification,nfpt
+personal training certification,ace certified
+personal training certification,certified personal trainer
+personal training,personal trainer
+fitness assessment,fitness assessments
+fitness assessment,body composition
+exercise physiology,exercise physiology
+exercise program design,exercise programs
+exercise program design,workout plans
+exercise program design,workout programs
+nutrition,nutrition coaching
+nutrition,nutritional
+group fitness,group fitness instruction
+group fitness,group exercise
+injury prevention,injury prevention
+crop production,crop management
+livestock management,livestock
+soil science,soil management
+soil science,soil health
+farm management,farm manager
+precision agriculture,gps guidance
+pesticide applicator license,pesticide applicator
+pesticide applicator license,pesticide license
+pest management,integrated pest management
+pest management,ipm
+pest management,pest control
+irrigation,irrigation
+food safety,haccp
+sustainable agriculture,sustainable farming
+sustainable agriculture,organic farming
+sustainable agriculture,regenerative agriculture
+farm equipment,farm machinery
+farm equipment,agricultural equipment
+mba,master of business administration
+mba,m.b.a
+management consulting,consulting
+management consulting,consultant
+business strategy,strategic planning
+benchmarking,benchmarking
+workshop facilitation,facilitate workshops
+workshop facilitation,facilitated workshops
+workshop facilitation,facilitation
+roi analysis,return on investment
+roi analysis,roi
+social media management,social media
+social media management,social media marketing
+social media platforms,facebook
+social media platforms,instagram
+social media platforms,twitter
+social media platforms,linkedin
+social media platforms,tiktok
+social media platforms,youtube
+social media advertising,facebook ads
+social media advertising,facebook ads manager
+social media advertising,linkedin campaign manager
+social media advertising,paid social
+social media management tools,hootsuite
+social media management tools,sprout social
+canva,canva
+adobe creative suite,photoshop
+adobe creative suite,adobe photoshop
+adobe creative suite,illustrator
+adobe creative suite,indesign
+adobe creative suite,premiere pro
+adobe creative suite,adobe premiere
+copywriting,copy writing
+graphic design,graphic designer
+video editing,video editor
+seo,search engine optimization
+content creation,content strategy
+community management,community manager
+influencer marketing,influencers
+crisis communications,crisis communication
+crisis communications,crisis management
+brand management,branding
+marketing analytics,google analytics
+marketing analytics,social media analytics
+a/b testing,ab testing
+a/b testing,split testing
+email marketing,constant contact
+email marketing,mailchimp
+digital marketing,digital marketing
+public relations,public relations
+press releases,press release
+curatorial work,curating
+curatorial work,curated
+curatorial work,curation
+curatorial work,curator
+exhibition planning,exhibitions
+exhibition planning,exhibition design
+exhibition planning,exhibition development
+art history,art history
+art handling,art handling
+collector relations,collectors
+automotive diagnostics,diagnostic procedures
+automotive diagnostics,automotive diagnostic software
+automotive repair,auto repair
+dealer management systems,dealer management system
+warranty administration,warranty claims
+osha,osha
+construction management,construction manager
+construction management software,procore
+construction management software,plangrid
+primavera p6,p6
+primavera p6,primavera
+microsoft project,ms project
+cpm scheduling,critical path method
+cpm scheduling,critical path
+aia contracts,aia contract documents
+aia contracts,aia
+cost estimating,cost estimates
+cost estimating,estimating
+value engineering,value engineering
+change orders,change order
+change orders,change order management
+rfis,rfi
+rfis,requests for information
+submittals,shop drawings
+construction drawings,construction documents
+construction drawings,blueprints
+construction drawings,blueprint reading
+building codes,building code
+building codes,ibc
+building codes,asce 7
+building codes,aisc
+permitting,permits
+subcontractor management,subcontractors
+punch lists,punch list
+construction administration,construction administration
+pe license,professional engineer
+pe license,p.e.
+structural analysis,structural design
+structural analysis,structural engineering
+structural analysis software,etabs
+structural analysis software,sap2000
+autocad,auto cad
+revit,bim
+revit,building information modeling
+leed,leed ap
+a&p certificate,airframe and powerplant
+a&p certificate,a&p
+faa regulations,faa
+faa regulations,14 cfr
+aircraft maintenance,aviation maintenance
+aircraft maintenance,airworthiness
+safety management systems,safety management system
